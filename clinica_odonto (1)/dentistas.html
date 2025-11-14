@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dentistas - Clinica Odonto</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <aside class="sidebar">
+    <div class="logo"><img src="imagens/lo.png" alt="logo"><h1>OdontoVision</h1></div>
+    <nav class="menu">
+     
+      <a href="home.html">Home</a>
+      <a href="pacientes.html">Pacientes</a>
+      <a href="dentistas.html">Dentistas</a>
+      <a href="consultas.html">Consultas</a>
+      <a href="financeiro.html">Financeiro</a>
+    </nav>
+  </aside>
+  <main class="container">
+    <div class="header"><div><h1>Dentistas</h1><p class="lead">Gerencie dentistas</p></div></div>
+    <section class="card">
+      <form class="form-inline" onsubmit="return false;">
+<input type="text" placeholder="Nome"><input type="text" placeholder="CRO"><input type="text" placeholder="Especialidade"><input type="text" placeholder="Telefone"><input type="text" placeholder="E-mail"><button class="btn btn-add">Salvar</button>
+</form>
+      <div class="table card">
+        <table>
+          <thead><tr><th>Nome</th><th>CRO</th><th>Especialidade</th><th>Telefone</th><th>E-mail</th><th>Ações</th></tr></thead>
+          <tbody>
+            <tr><td>Dra. Ana</td><td>CRO-12345</td><td>Ortodontia</td><td>(11) 91234-0000</td><td>ana@odonto.com</td><td class='actions'><button class='btn btn-edit'>Editar</button><button class='btn btn-delete'>Excluir</button></td></tr>
+
+            <tr><td>Dr. Bruno</td><td>CRO-23456</td><td>Endodontia</td><td>(11) 92345-0000</td><td>bruno@odonto.com</td><td class='actions'><button class='btn btn-edit'>Editar</button><button class='btn btn-delete'>Excluir</button></td></tr>
+
+            <tr><td>Dra. Âgela</td><td>CRO-78789</CRO-98765></td><td>Odontopediatria</td><td>(11) 96745-0900</td><td> Âgela@odonto.com</td><td class='actions'><button class='btn btn-edit'>Editar</button><button class='btn btn-delete'>Excluir</button></td></tr>
+
+            <tr><td>Dra.Raphaella</td><td>CRO-23456</td><td>Anamnese odontológica </td><td>(11) 92370-8900</td><td>Raphaella@odonto.com</td><td class='actions'><button class='btn btn-edit'>Editar</button><button class='btn btn-delete'>Excluir</button></td></tr>
+
+            <tr><td>Dr. Daniel </td><td>CRO-09876</CRO-09876></td><td>Exodontia  </td><td>(11) 94321-1234</td><td>Daniel@odonto.com</td><td class='actions'><button class='btn btn-edit'>Editar</button><button class='btn btn-delete'>Excluir</button></td></tr>
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

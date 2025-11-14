@@ -1,0 +1,87 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background-color: #11858a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+.sidebar img {
+  width: 100px;
+  margin-bottom: 20px;
+}
+.sidebar a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 0;
+  width: 100%;
+  text-align: center;
+  transition: background 0.3s;
+}
+.sidebar a:hover {
+  background-color: #0e6e72;
+}
+.main {
+  margin-left: 220px;
+  padding: 20px;
+}
+h1 {
+  color: #11858a;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: #11858a;
+  color: white;
+}
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+button.editar {
+  background-color: #11858a;
+  color: white;
+}
+button.excluir {
+  background-color: #e74c3c;
+  color: white;
+}
+form {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+form input {
+  padding: 8px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+form button {
+  background-color: #11858a;
+  color: white;
+}

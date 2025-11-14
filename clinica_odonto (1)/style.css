@@ -1,0 +1,63 @@
+
+:root{
+  --primary: #11858a;
+  --danger: #2f4542;
+  --bg: #f4f4f4;
+  --card: #fff;
+  --text: #333;
+  --muted: #777;
+  --accent: #ff9800;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Arial;background:var(--bg);color:var(--text)}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:220px;background:linear-gradient(180deg,var(--primary),#0f6b69);padding:22px;color:white;display:flex;flex-direction:column;gap:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:48px;width:auto;border-radius:6px;background:white;padding:4px}
+.logo h1{font-size:18px;margin:0;font-weight:700}
+.menu{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.menu a{color:rgba(255,255,255,0.95);text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:600}
+.menu a:hover{background:rgba(255,255,255,0.06)}
+.container{margin-left:240px;padding:28px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+h1,h2{color:var(--primary);margin:0}
+p.lead{color:var(--muted);margin:8px 0 0}
+
+/* Chart styles */
+.chart {max-width:900px;margin:14px 0}
+.month-row{display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid #efefef}
+.month-label{width:90px;font-weight:700;color:var(--muted)}
+.bar-wrap{flex:1}
+.stack{background:#e9e9e9;border-radius:999px;height:22px;overflow:hidden;display:flex}
+.stack .present{background:var(--primary);height:100%}
+.stack .absent{background:var(--danger);height:100%}
+
+/* Table and form */
+.form-inline{display:flex;flex-wrap:wrap;gap:10px;background:var(--card);padding:12px;border-radius:8px;align-items:center}
+.form-inline input{padding:8px;border:1px solid #ddd;border-radius:6px}
+.table{margin-top:14px;overflow:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:6px;overflow:hidden}
+th,td{padding:12px 14px;border-bottom:1px solid #eee;text-align:left;font-size:14px}
+th{background:var(--primary);color:white}
+tr:nth-child(even){background:#fafafa}
+.actions{display:flex;gap:8px}
+.btn{padding:6px 10px;border-radius:6px;border:none;cursor:pointer;font-weight:600}
+.btn-add{background:var(--primary);color:white}
+.btn-edit{background:var(--primary);color:white}
+.btn-delete{background:var(--danger);color:white}
+
+/* Login page */
+.login-wrap{display:flex;min-height:100vh;align-items:center;justify-content:center}
+.login-box{background:var(--card);padding:28px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08);width:360px}
+.login-box h2{color:var(--primary);margin-bottom:6px}
+.login-box form{display:flex;flex-direction:column;gap:10px}
+.login-box input{padding:10px;border:1px solid #ddd;border-radius:6px}
+.login-box button{padding:10px;border-radius:6px;border:none;background:var(--primary);color:white;font-weight:700}
+
+/* responsive */
+@media(max-width:800px){
+  .sidebar{position:relative;width:100%;display:flex;flex-direction:row;padding:10px;gap:10px}
+  .container{margin-left:0;padding:12px}
+  .logo h1{display:none}
+  .month-label{display:none}
+}
